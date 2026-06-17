@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>書籍爬蟲</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>📚 書籍爬蟲</h1>
+
+    <button id="scrape-btn" onclick="startScrape()">開始爬取</button>
+    <button id="download-btn" onclick="downloadCSV()">下載 CSV</button>
+
+    <p id="status"></p>
+
+    <table id="result-table" style="display:none">
+        <thead>
+            <tr><th>#</th><th>書名</th><th>價格</th></tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+    </table>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
