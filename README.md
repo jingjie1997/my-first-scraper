@@ -49,7 +49,7 @@ MY_FIRST_SCRAPER/
 ### 1. Clone 專案
 
 ```bash
-git clone https://github.com/你的帳號/my-first-scraper.git
+git clone https://github.com/jingjie1997/my-first-scraper.git
 cd my-first-scraper
 ```
 
